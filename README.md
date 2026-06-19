@@ -1124,11 +1124,9 @@ Accuracy vs performance tradeoffs
 CLI-driven simulation
 ```
 
-It is small enough to read in one sitting but broad enough to discuss architecture, correctness, concurrency, persistence, and performance.
-
 ---
 
-## Interview Talking Points
+## Design Choices
 
 ### Why multiple algorithms?
 
@@ -1205,20 +1203,6 @@ Upsert behavior
 Startup restore
 Audit logging
 Graceful degradation
-```
-
----
-
-## Resume Bullet
-
-```text
-Built Rlimit, a C++17 multi-tenant rate limiting engine implementing Token Bucket, Fixed Window Counter, Sliding Window Log, Sliding Window Counter, and Leaky Bucket algorithms with mutex-protected policy evaluation, SQLite persistence, request audit logging, benchmark metrics, and a 56-test validation suite.
-```
-
-Benchmark-focused version:
-
-```text
-Benchmarked 5 rate limiting algorithms across 100,000 requests, compared exact vs approximate sliding-window behavior, and stress-tested unsafe concurrent evaluation across 20 runs to quantify real race-condition over-allows.
 ```
 
 ---
